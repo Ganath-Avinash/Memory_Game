@@ -1,0 +1,49 @@
+body {
+    background-color: rgb(54, 69, 69);
+    background-size: cover;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: white;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+h1{
+    font-size: 4.5vh;
+}
+
+#hj{
+    text-align: center;
+}
+
+button{
+    all: unset;
+    padding: 10px;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 2px 2px 42px white;
+}
+
+
+#board {
+    height: 532px;
+    width: 475px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(146, 63, 63);
+    border: 10px solid rgb(120, 114, 114);
+    box-shadow: 0px 0px 50px rgb(131, 68, 68);
+}
+
+#main{
+    display: none;
+}
+
+.card {
+    height: 128px;
+    width: 90px;
+    margin: 2.5px;
+}
