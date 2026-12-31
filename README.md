@@ -1,62 +1,9 @@
-# 🧠 Memory Game – Flip & Match
+# Memory Game
 
-## 🎮 About
+Flip two cards at a time and find every matching pair. A small browser game in plain HTML, CSS and JavaScript, with card animations and sound.
 
-Flip the cards and find all matching pairs to win!
+Two players, twenty cards, ten pairs. The cards are shuffled for each game. Matching cards stay open, and the others flip back.
 
-This is a browser-based Memory Matching Game built using core frontend technologies.  
-The objective is to flip two cards at a time and match all pairs with the least number of moves.
+**[Play it in your browser](https://ganath-avinash.github.io/Memory_Game/)**, or download the repository and open `index.html`.
 
----
-
-## 🚀 Features
-
-- 🎴 Card flip animation
-- 🧩 Matching pair logic
-- 🔄 Shuffle functionality
-- 🏆 Win detection system
-- 📱 Responsive design
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5  
-- CSS3  
-- JavaScript 
-
----
-
-## 🧠 Game Logic
-
-- Cards are shuffled at the start of the game.
-- Player flips two cards at a time.
-- If the cards match → they remain open.
-- If they don’t match → they flip back.
-- Game ends when all pairs are matched.
-
----
-
-## 🎯 Learning Outcomes
-
-Through this project, I improved:
-
-- DOM manipulation skills
-- Event handling in JavaScript
-- Game logic implementation
-- CSS animations and transitions
-- Logical thinking & UI structuring
-
----
-
-## 🔮 Future Improvements
-
-- Add timer functionality
-- Add difficulty levels
-
-
-### ⭐ If you enjoyed the game, consider giving this repository a star!
-
-
-
-
+One of my first projects, made to learn page events and animation. Made by [Ganath Avinash](https://github.com/Ganath-Avinash).
